@@ -12,10 +12,6 @@ Proyek ini mengimplementasikan pipeline *stereo vision* menggunakan Python (`Ope
 │   ├── R.npy, T.npy, Q.npy
 │   ├── roi_l.npy, roi_r.npy, img_size.npy
 │   └── map_l_x.npy, map_l_y.npy, map_r_x.npy, map_r_y.npy
-├── videos/
-│   └── videotest.mp4
-├── demo/
-│   └── stereo_demo.mp4
 ├── rectify-test.py
 ├── measure-stereo.py
 └── README.md
