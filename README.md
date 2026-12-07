@@ -18,6 +18,6 @@ Proyek ini mengimplementasikan pipeline *stereo vision* menggunakan Python (`Ope
 ```
 ## Video demonstrasi, sebelum dan sesudah hasil eksekusi program
 * **Video Input Stereo:**
-  * [![video](PCVStereocamproj/Hasil/subyek.png)](https://youtu.be/Q0HFbRJx-QY)
+  * [![video](PCVStereocamproj/Hasil/Thumbnail.png)](https://youtu.be/Q0HFbRJx-QY)
 * **Video Demo Program:**
   * [![video](PCVStereocamproj/Hasil/subyek.png)](https://youtu.be/V_D3MX4woCE?t=55)
