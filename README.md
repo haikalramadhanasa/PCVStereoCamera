@@ -15,3 +15,9 @@ Proyek ini mengimplementasikan pipeline *stereo vision* menggunakan Python (`Ope
 ├── rectify-test.py
 ├── measure-stereo.py
 └── README.md
+```
+## Video demonstrasi, sebelum dan sesudah hasil eksekusi program
+* **Video Input Stereo:**
+  * [video](https://youtu.be/Q0HFbRJx-QY)
+* **Video Demo Program:**
+  * [videp](https://youtu.be/V_D3MX4woCE?t=55)
