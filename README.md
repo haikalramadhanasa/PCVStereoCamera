@@ -3,6 +3,22 @@
 ## Ringkasan Proyek
 Proyek ini mengimplementasikan pipeline *stereo vision* menggunakan Python (`OpenCV` dan `NumPy`) berdasarkan data kalibrasi kamera stereo (`10x7` *inner corners*, ukuran kotak `25 mm`) untuk melakukan rektifikasi citra, estimasi *disparity* dan kedalaman (`Z`), serta pengukuran dimensi subjek dan objek dalam satuan `cm`.
 
+
+
+## Struktur Repositori
+```text
+.
+├── Calibrationdata/
+│   ├── K_l.npy, K_r.npy
+│   ├── dist_l.npy, dist_r.npy
+│   ├── R.npy, T.npy, Q.npy
+│   ├── roi_l.npy, roi_r.npy, img_size.npy
+│   └── map_l_x.npy, map_l_y.npy, map_r_x.npy, map_r_y.npy
+├── rectify-test.py
+├── measure-stereo.py
+└── README.md
+```
+
 ## Ringkasan Perhitungan & Evaluasi
 
 ### Rumus yang Digunakan
@@ -24,19 +40,6 @@ Proyek ini mengimplementasikan pipeline *stereo vision* menggunakan Python (`Ope
 | **OBJEK (MSI Bravo 15)** | Lebar (`L`) | 473.4 cm | 27.0 cm | 25.9 cm | +1.1 cm | ~4.25% |
 | **OBJEK (MSI Bravo 15)** | Tinggi (`T_box`) | 473.4 cm | 39.1 cm | 35.9 cm | +3.2 cm | ~8.91% |
 
-## Struktur Repositori
-```text
-.
-├── Calibrationdata/
-│   ├── K_l.npy, K_r.npy
-│   ├── dist_l.npy, dist_r.npy
-│   ├── R.npy, T.npy, Q.npy
-│   ├── roi_l.npy, roi_r.npy, img_size.npy
-│   └── map_l_x.npy, map_l_y.npy, map_r_x.npy, map_r_y.npy
-├── rectify-test.py
-├── measure-stereo.py
-└── README.md
-```
 ## Video demonstrasi, sebelum dan sesudah hasil eksekusi program
 * **Video Input Stereo:**
   * [![video](PCVStereocamproj/Hasil/Thumbnail.png)](https://youtu.be/Q0HFbRJx-QY)
